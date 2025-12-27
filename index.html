@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkatan 2025 - SMP Djama'atul Ichwan</title>
+    <style>
+        :root {
+            /* Palette Warna Toy Story */
+            --sky-blue: #40B5E8; /* Warna awan Andy */
+            --woody-yellow: #F9D00F; /* Kuning baju Woody */
+            --buzz-green: #77B52C; /* Hijau Buzz */
+            --toy-red: #E82B2D; /* Merah Logo */
+            --cloud-white: #ffffff;
+            --dark-blue: #0A5394;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #E8F6FE; /* Biru muda pucat */
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--sky-blue);
+            background-image: radial-gradient(var(--cloud-white) 20%, transparent 20%),
+                              radial-gradient(var(--cloud-white) 20%, transparent 20%);
+            background-position: 0 0, 50px 50px;
+            background-size: 100px 100px; /* Efek wallpaper awan Andy */
+            color: var(--dark-blue);
+            padding: 4rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-bottom: 8px solid var(--woody-yellow);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 3px 3px 0px var(--woody-yellow), 5px 5px 0px var(--toy-red);
+            -webkit-text-stroke: 1px white;
+        }
+
+        section {
+            padding: 50px 10%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h2 {
+            color: var(--toy-red);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            border-bottom: 5px solid var(--buzz-green);
+            padding-bottom: 5px;
+            font-weight: 900;
+        }
+
+        .img-wrapper {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 4 / 3;
+            background: #ddd;
+            border: 8px solid white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .grid-struktur {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 4px solid var(--woody-yellow);
+            box-shadow: 5px 5px 0px var(--buzz-green);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card h3 { margin: 0 0 10px 0; color: #7f8c8d; font-size: 0.9rem; text-transform: uppercase; }
+        .card p { margin: 0; font-size: 1.2rem; font-weight: bold; color: var(--dark-blue); }
+
+        .sosmed-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            text-decoration: none;
+            color: white;
+            border-radius: 50px; /* Tombol lebih bulat khas mainan */
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 0px rgba(0,0,0,0.2);
+        }
+
+        .tk { background: #000; }
+        .ig { background: #E1306C; }
+        .sp { background: #1DB954; }
+
+        .btn:hover { transform: translateY(-3px); filter: brightness(1.1); }
+
+        .info-sekolah {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            border: 3px dashed var(--sky-blue);
+            text-align: center;
+            max-width: 700px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .footer {
+            background: var(--dark-blue);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            border-top: 8px solid var(--buzz-green);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ANGKATAN 2025</h1>
+    <p><strong>SMP Djama'atul Ichwan</strong></p>
+</header>
+
+<section id="halaman1">
+    <h2>Foto Bersama MPLS</h2>
+    <div class="img-wrapper">
+        <img src="https://lh3.googleusercontent.com/u/0/d/1yAVd_8LZHnfMZcOnWKtgivYUOWSlDI4m" alt="Foto MPLS">
+    </div>
+</section>
+
+<section id="halaman2">
+    <h2>Struktur Kelas</h2>
+    <div class="grid-struktur">
+        <div class="card"><h3>Ketua Kelas</h3><p>Zaidan</p></div>
+        <div class="card"><h3>Wakil Ketua</h3><p>Maul</p></div>
+        <div class="card"><h3>Sekretaris</h3><p>Elin & Kean</p></div>
+        <div class="card"><h3>Bendahara</h3><p>Hinata & Karina</p></div>
+    </div>
+</section>
+
+<section id="halaman3">
+    <h2>Link Akun Kelas</h2>
+    <div class="sosmed-container">
+        <a href="https://www.tiktok.com/@thebest.viipost?_r=1&_t=ZS-92Z6d4W4UQZ" target="_blank" class="btn tk">TikTok</a>
+        <a href="https://www.instagram.com/thebest.viipost?igsh=NGJweXBrbWlvNGp6" target="_blank" class="btn ig">Instagram</a>
+        <a href="https://open.spotify.com/playlist/3pCuyQ9cQeCOu8qHNNLFiv?si=eq1pOyIJTz27ZdzJEJyOZQ" target="_blank" class="btn sp">Spotify</a>
+    </div>
+</section>
+
+<section id="halaman4">
+    <h2>Moment Random</h2>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; width: 100%;">
+        <div class="img-wrapper" style="max-width: 450px;">
+            <img src="https://lh3.googleusercontent.com/u/0/d/12enZaZ3zn4xzu6PFjvk98Eiut50W4V5n" alt="Moment 1">
+        </div>
+        <div class="img-wrapper" style="max-width: 450px;">
+            <img src="https://lh3.googleusercontent.com/u/0/d/1Bgj3wL2AfxbkykYpycBjKOWNs3JL-TPg" alt="Moment 2">
+        </div>
+    </div>
+</section>
+
+<section id="detail">
+    <h2>Tentang Sekolah</h2>
+    <div class="info-sekolah">
+        <p><strong>SMP Djama'atul Ichwan</strong> bukan sekadar gedung tempat belajar, tapi rumah kedua di mana tawa dan ambisi menyatu.</p>
+        <p><em>"You've got a friend in us!"</em></p>
+        <p>Sebagai <strong>Angkatan 2025</strong>, kami adalah saksi bisu betapa serunya masa remaja di sekolah ini. Kami bangga menjadi bagian dari keluarga besar ini!</p>
+    </div>
+</section>
+
+<div class="footer">
+    <p>© 2025 Angkatan 2025 - SMP Djama'atul Ichwan</p>
+    <p><strong>To Infinity and Beyond! 🚀</strong></p>
+</div>
+
+</body>
+</html>
